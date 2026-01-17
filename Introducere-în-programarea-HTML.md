@@ -1,4 +1,4 @@
-<section class="blog-intro">
+`<section class="blog-intro">
   <h1>Introducere în programarea HTML</h1>
   <p>
     În era digitală, aproape fiecare site web pe care îl vizitezi este construit
@@ -21,3 +21,4 @@
     ideal să începi cu HTML, limbajul care stă la baza întregului web.
   </p>
 </section>
+`
